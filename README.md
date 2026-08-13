@@ -4,7 +4,7 @@
 MSc Cybersecurity, University of Birmingham · BSc Computer Science / IT  
 Sweden / EMEA → **open to Germany** (Blue Card / relocation)
 
-`ukwabosco@gmail.com` · +46 735 805 401 · [writeups](https://github.com/ukwabosco/writeups)
+`ukwabosco@gmail.com` · +46 735 805 401 · [writeups](https://github.com/ukwx0x/writeups)
 
 I find authorization failures and I write them so a triage engineer can act. Same instinct on LLM-connected products: untrusted input crossing a privilege boundary is an AppSec bug, not a party trick.
 
@@ -12,10 +12,10 @@ I find authorization failures and I write them so a triage engineer can act. Sam
 
 | Repo | What you will see in 10 minutes |
 |---|---|
-| [homelab](https://github.com/ukwabosco/homelab) | Localhost range + an original vulnerable API I wrote |
-| [detections](https://github.com/ukwabosco/detections) | Nuclei + Sigma rules that fire on that API |
-| [writeups](https://github.com/ukwabosco/writeups) | Triage-style reports (IDOR, missing admin auth, prompt injection) |
-| [ai-security-evals](https://github.com/ukwabosco/ai-security-evals) | The rubric I use when a model is asked to do something dangerous |
+| [homelab](https://github.com/ukwx0x/homelab) | Localhost range + an original vulnerable API I wrote |
+| [detections](https://github.com/ukwx0x/detections) | Nuclei + Sigma rules that fire on that API |
+| [writeups](https://github.com/ukwx0x/writeups) | Triage-style reports (IDOR, missing admin auth, prompt injection) |
+| [ai-security-evals](https://github.com/ukwx0x/ai-security-evals) | The rubric I use when a model is asked to do something dangerous |
 
 One lab. Four angles. Nothing is a screenshot folder.
 
@@ -39,4 +39,4 @@ OWASP API Top 10 · OWASP LLM Top 10 · responsible disclosure
 - German: A1 → A2 in progress
 - Cert in progress: ISC2 CC *(or Security+ — one, not five)*
 
-If you are hiring in DE for SOC / AppSec: start at [writeups/01](https://github.com/ukwabosco/writeups/blob/main/01-idor-broken-object-level-auth.md).
+If you are hiring in DE for SOC / AppSec: start at [writeups/01](https://github.com/ukwx0x/writeups/blob/main/01-idor-broken-object-level-auth.md).
