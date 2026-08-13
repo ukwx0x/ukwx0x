@@ -1,42 +1,24 @@
 # Ukwa Zikora Bosco
 
-**Security Analyst · AppSec & AI Security**  
-MSc Cybersecurity, University of Birmingham · BSc Computer Science / IT  
-Sweden / EMEA → **open to Germany** (Blue Card / relocation)
+**Security Analyst · AppSec · AI Security**  
+MSc Cybersecurity, University of Birmingham · BSc Computer Science / IT
 
-`ukwabosco@gmail.com` · +46 735 805 401 · [writeups](https://github.com/ukwx0x/writeups)
+I find authorization failures and write them so a triage engineer can act. Same instinct on LLM-connected products: untrusted input crossing a privilege boundary is an AppSec bug.
 
-I find authorization failures and I write them so a triage engineer can act. Same instinct on LLM-connected products: untrusted input crossing a privilege boundary is an AppSec bug, not a party trick.
+## Public work
 
-## Proof (read in this order)
-
-| Repo | What you will see in 10 minutes |
+| Repo | What it is |
 |---|---|
-| [homelab](https://github.com/ukwx0x/homelab) | Localhost range + an original vulnerable API I wrote |
-| [detections](https://github.com/ukwx0x/detections) | Nuclei + Sigma rules that fire on that API |
+| [homelab](https://github.com/ukwx0x/homelab) | Localhost range + an original vulnerable API |
+| [detections](https://github.com/ukwx0x/detections) | Nuclei + Sigma rules tested against that API |
 | [writeups](https://github.com/ukwx0x/writeups) | Triage-style reports (IDOR, missing admin auth, prompt injection) |
-| [ai-security-evals](https://github.com/ukwx0x/ai-security-evals) | The rubric I use when a model is asked to do something dangerous |
+| [ai-security-evals](https://github.com/ukwx0x/ai-security-evals) | Rubric for security-sensitive model evaluation |
 
-One lab. Four angles. Nothing is a screenshot folder.
+One lab, four angles.
 
-## What I want to be hired to do
+## Stack
 
-- Junior Security Analyst / SOC L1
-- Junior Application Security
-- AI-security evaluation (dual-use, prompt injection, code review of model output)
-
-I am not applying as a senior red-teamer. I am applying as someone who can already write the ticket.
-
-## Stack I actually use
-
-Linux (EndeavourOS) · Python · nmap · nuclei · ffuf · Docker · Burp/Caido · git  
+Linux · Python · nmap · nuclei · ffuf · Docker · git  
 OWASP API Top 10 · OWASP LLM Top 10 · responsible disclosure
 
-## Currently
-
-- MSc Cybersecurity, University of Birmingham (2026–)
-- Public lab + writeups (this profile)
-- German: A1 → A2 in progress
-- Cert in progress: ISC2 CC *(or Security+ — one, not five)*
-
-If you are hiring in DE for SOC / AppSec: start at [writeups/01](https://github.com/ukwx0x/writeups/blob/main/01-idor-broken-object-level-auth.md).
+Start here: [writeups/01](https://github.com/ukwx0x/writeups/blob/main/01-idor-broken-object-level-auth.md)
